@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Srishti Gupta - Web Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<style>
+    body {
+        font-family: 'Inter', sans-serif;
+    }
+
+    h1, h2, h3, h4 {
+        font-family: 'Poppins', sans-serif;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .bg-gray-50 {
+        background-color: #f9fafb;
+    }
+
+    .bg-white {
+        background-color: #ffffff;
+    }
+
+    .bg-blue-600 {
+        background-color: #2563eb;
+    }
+
+    .bg-blue-100 {
+        background-color: #dbeafe;
+    }
+
+    .bg-purple-100 {
+        background-color: #f3e8ff;
+    }
+
+  
+
+    
+    
+</style>
+<body class="bg-gray-50 text-gray-800 font-sans leading-relaxed">
+
+    <!-- Navbar -->
+    <header class="bg-white shadow sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold text-blue-600">Srishti Gupta</h1>
+            <nav class="space-x-6">
+                <a href="#about" class="hover:text-blue-500">About</a>
+                <a href="#skills" class="hover:text-blue-500">Skills</a>
+                <a href="#projects" class="hover:text-blue-500">Projects</a>
+                <a href="#contact" class="hover:text-blue-500">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="text-center py-20 bg-gradient-to-r from-blue-100 to-purple-100">
+        <img src="sristi.jpg" alt="Your Photo"
+            class="w-32 h-32 rounded-full mx-auto mb-4 border-4 border-white shadow-lg">
+        <h2 class="text-4xl font-extrabold mb-2 text-gray-800">Hi, I'm Srishti Gupta</h2>
+        <p class="text-lg text-gray-600 mb-6">Web Developer | HTML, CSS, JavaScript, React, Tailwind</p>
+        <a href="#projects" class="bg-blue-600 text-white px-6 py-3 rounded-full hover:bg-blue-700 transition">See My
+            Projects</a>
+    </section>
+
+    <!-- About Section -->
+   <section id="about" class="py-16 px-6 bg-white">
+  <div class="container mx-auto flex flex-col md:flex-row items-center md:items-start gap-10">
+
+    <!-- Left: Image -->
+    <div class="md:w-1/2 flex justify-center md:justify-start">
+      <img src="web.webp" alt="About Me" class="w-80 h-auto object-cover rounded-lg shadow-md">
+    </div>
+
+    <!-- Right: Text -->
+    <div class="md:w-1/2 text-center md:text-left">
+      <h3 class="text-3xl font-bold mb-4">About Me</h3>
+      <p class="text-3xl text-gray-700">
+        I am a passionate and creative Web Developer who loves turning ideas into real-life websites.
+        With strong knowledge of front-end technologies, I build responsive and interactive websites 
+        that deliver a great user experience.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 px-6 bg-gray-100">
+        <div class="container mx-auto max-w-4xl text-center">
+            <h3 class="text-3xl font-bold mb-10">Skills</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="bg-white p-4 rounded shadow font-semibold">HTML5</div>
+                <div class="bg-white p-4 rounded shadow font-semibold">CSS3</div>
+                <div class="bg-white p-4 rounded shadow font-semibold">JavaScript</div>
+                <div class="bg-white p-4 rounded shadow font-semibold">React</div>
+                <div class="bg-white p-4 rounded shadow font-semibold">Tailwind CSS</div>
+                <div class="bg-white p-4 rounded shadow font-semibold">Bootstrap</div>
+                <div class="bg-white p-4 rounded shadow font-semibold">Git & GitHub</div>
+                <div class="bg-white p-4 rounded shadow font-semibold">Responsive Design</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 px-6 bg-white">
+        <div class="container mx-auto text-center">
+            <h3 class="text-3xl font-bold mb-10">Projects</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-100 p-6 rounded-lg shadow-md hover:shadow-xl transition">
+                    <h4 class="text-xl font-bold mb-2">Portfolio Website</h4>
+                    <p class="text-gray-700 mb-2">Personal portfolio site built with Tailwind.</p>
+                    <a href="https://your-portfolio-link.com" target="_blank" class="text-blue-600 underline">View
+                        Project</a>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-lg shadow-md hover:shadow-xl transition">
+                    <h4 class="text-xl font-bold mb-2">To-Do App</h4>
+                    <p class="text-gray-700 mb-2">A simple to-do list app built with JavaScript.</p>
+                    <a href="https://your-todo-app-link.com" target="_blank" class="text-blue-600 underline">View
+                        Project</a>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-lg shadow-md hover:shadow-xl transition">
+                    <h4 class="text-xl font-bold mb-2">Weather App</h4>
+                    <p class="text-gray-700 mb-2">Weather forecast app using OpenWeather API.</p>
+                    <a href="https://your-weather-app-link.com" target="_blank" class="text-blue-600 underline">View
+                        Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="min-h-screen flex items-center justify-center py-12 px-6">
+    <div class="max-w-3xl w-full bg-white rounded-lg shadow-lg p-8">
+      <h2 class="text-3xl font-bold mb-6 text-center text-blue-600">Contact Me</h2>
+      
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="space-y-6">
+        <!-- Name -->
+        <div>
+          <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+          <input type="text" id="name" name="name" required
+                 class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+        </div>
+
+        <!-- Email -->
+        <div>
+          <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+          <input type="email" id="email" name="_replyto" required
+                 class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+        </div>
+
+        <!-- Message -->
+        <div>
+          <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+          <textarea id="message" name="message" rows="5" required
+                    class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="text-center">
+          <button type="submit"
+                  class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 transition">
+            Send Message
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-600 text-white text-center py-6 mt-10">
+        <p>&copy; 2025 Srishti Gupta | All Rights Reserved</p>
+    </footer>
+
+</body>
+
+</html>
